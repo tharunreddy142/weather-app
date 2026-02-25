@@ -10,8 +10,7 @@ import {
   Droplets,
   Eye,
   Gauge,
-  Thermometer,
-  Navigation
+  Thermometer
 } from 'lucide-react'
 import weatherApi from '../services/weatherApi'
 import type { CurrentWeatherData } from '../types/weather'

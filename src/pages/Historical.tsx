@@ -6,7 +6,6 @@ import {
   Wind,
   Droplets,
   Sun,
-  Cloud,
   ChevronDown,
   ChevronUp,
   Clock,
@@ -16,7 +15,7 @@ import weatherApi from '../services/weatherApi'
 import type { HistoricalData } from '../types/weather'
 import SearchBar from '../components/SearchBar'
 import type { SearchFilters, Units } from '../types/weather'
-import { format, parseISO } from 'date-fns'
+import { format } from 'date-fns'
 
 const getUnitLabel = (unit: Units) => {
   switch (unit) {

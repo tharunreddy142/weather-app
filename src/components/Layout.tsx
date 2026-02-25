@@ -7,8 +7,7 @@ import {
   Waves,
   MapPin,
   LayoutDashboard,
-  Menu,
-  X
+  Menu
 } from 'lucide-react'
 import { useState } from 'react'
 

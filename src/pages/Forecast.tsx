@@ -1,7 +1,5 @@
 import { useState } from 'react'
 import {
-  Calendar,
-  Thermometer,
   Wind,
   Droplets,
   Sun,

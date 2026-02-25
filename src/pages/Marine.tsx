@@ -2,11 +2,9 @@ import { useState } from 'react'
 import {
   Waves,
   MapPin,
-  Thermometer,
   Wind,
   Navigation,
   Droplets,
-  Eye,
   Gauge,
   Sun,
   Cloud,
